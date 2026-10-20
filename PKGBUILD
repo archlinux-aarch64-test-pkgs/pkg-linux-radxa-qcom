@@ -1,6 +1,6 @@
 pkgbase=linux-radxa-qcom
 pkgver=7.0.11
-pkgrel=2
+pkgrel=3
 pkgdesc='linux-radxa-qcom'
 url='https://github.com/radxa/kernel'
 arch=(
