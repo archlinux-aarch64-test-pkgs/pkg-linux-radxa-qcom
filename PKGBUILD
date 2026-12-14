@@ -1,6 +1,6 @@
 pkgbase=linux-radxa-qcom
-pkgver=7.0.11
-pkgrel=3
+pkgver=7.3.6
+pkgrel=1
 pkgdesc='linux-radxa-qcom'
 url='https://github.com/radxa/kernel'
 arch=(
@@ -41,9 +41,9 @@ options=(
   !strip
 )
 _srcname=linux-${pkgver%.*}
-_srcbranch=linux-7.0.11
+_srccommit=7c93d2312baa996dc147885b0053b8853fa64056  # radxa/kernel linux-7.3.6
 source=(
-  $_srcname::git+$url#branch=$_srcbranch
+  $_srcname::git+$url#commit=$_srccommit
 )
 # validpgpkeys=(
 #   ABAF11C65A2970B130ABE3C479BE3E4300411886  # Linus Torvalds
